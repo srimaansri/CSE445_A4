@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotels xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="Hotels.xsd">
+
+  <!-- Hotel 1 - Example from assignment -->
+  <Hotel Rating="4.2">
+    <Name>Westin</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 2 -->
+  <Hotel Rating="4.5">
+    <Name>Marriott Marquis</Name>
+    <Phone>212-398-1900</Phone>
+    <Phone>800-228-9290</Phone>
+    <Address NearestAirport="JFK">
+      <Number>1535</Number>
+      <Street>Broadway</Street>
+      <City>New York</City>
+      <State>NY</State>
+      <Zip>10036</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 3 - No rating -->
+  <Hotel>
+    <Name>Hilton Garden Inn</Name>
+    <Phone>310-820-0999</Phone>
+    <Address NearestAirport="LAX">
+      <Number>2100</Number>
+      <Street>Sepulveda Blvd</Street>
+      <City>Los Angeles</City>
+      <State>CA</State>
+      <Zip>90025</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 4 -->
+  <Hotel Rating="4.7">
+    <Name>Hyatt Regency</Name>
+    <Phone>312-565-1234</Phone>
+    <Phone>888-421-1442</Phone>
+    <Address NearestAirport="ORD">
+      <Number>151</Number>
+      <Street>E Wacker Dr</Street>
+      <City>Chicago</City>
+      <State>IL</State>
+      <Zip>60601</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 5 - No rating -->
+  <Hotel>
+    <Name>Sheraton Phoenix Downtown</Name>
+    <Phone>602-262-2500</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>340</Number>
+      <Street>N 3rd St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 6 -->
+  <Hotel Rating="4.3">
+    <Name>Fairmont San Francisco</Name>
+    <Phone>415-772-5000</Phone>
+    <Phone>866-540-4491</Phone>
+    <Address NearestAirport="SFO">
+      <Number>950</Number>
+      <Street>Mason St</Street>
+      <City>San Francisco</City>
+      <State>CA</State>
+      <Zip>94108</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 7 -->
+  <Hotel Rating="4.6">
+    <Name>Ritz Carlton Boston</Name>
+    <Phone>617-574-7100</Phone>
+    <Phone>800-241-3333</Phone>
+    <Phone>617-574-7200</Phone>
+    <Address NearestAirport="Logan">
+      <Number>10</Number>
+      <Street>Avery St</Street>
+      <City>Boston</City>
+      <State>MA</State>
+      <Zip>02111</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 8 - No rating -->
+  <Hotel>
+    <Name>Embassy Suites</Name>
+    <Phone>206-414-1000</Phone>
+    <Address NearestAirport="SeaTac">
+      <Number>1000</Number>
+      <Street>1st Ave</Street>
+      <City>Seattle</City>
+      <State>WA</State>
+      <Zip>98104</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 9 -->
+  <Hotel Rating="4.4">
+    <Name>Four Seasons Miami</Name>
+    <Phone>305-358-3535</Phone>
+    <Phone>800-819-5053</Phone>
+    <Address NearestAirport="MIA">
+      <Number>1435</Number>
+      <Street>Brickell Ave</Street>
+      <City>Miami</City>
+      <State>FL</State>
+      <Zip>33131</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 10 -->
+  <Hotel Rating="4.1">
+    <Name>Omni Austin Hotel</Name>
+    <Phone>512-476-3700</Phone>
+    <Address NearestAirport="AUS">
+      <Number>700</Number>
+      <Street>San Jacinto Blvd</Street>
+      <City>Austin</City>
+      <State>TX</State>
+      <Zip>78701</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- Hotel 11 - No rating -->
+  <Hotel>
+    <Name>Courtyard Denver Downtown</Name>
+    <Phone>303-571-1114</Phone>
+    <Phone>888-236-2427</Phone>
+    <Address NearestAirport="DEN">
+      <Number>934</Number>
+      <Street>16th St</Street>
+      <City>Denver</City>
+      <State>CO</State>
+      <Zip>80202</Zip>
+    </Address>
+  </Hotel>
+
+</Hotels>

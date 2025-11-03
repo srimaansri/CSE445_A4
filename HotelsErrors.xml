@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ERROR 1: Root element should be "Hotels" but is "Hotel" -->
+<Hotel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="Hotels.xsd">
+
+  <!-- Hotel 1 - Example from assignment -->
+  <Hotel Rating="4.2">
+    <Name>Westin</Name>
+    <Phone>480-968-8885</Phone>
+    <Phone>800-937-8461</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- ERROR 2: Missing required attribute NearestAirport -->
+  <Hotel Rating="4.5">
+    <Name>Marriott Marquis</Name>
+    <Phone>212-398-1900</Phone>
+    <Phone>800-228-9290</Phone>
+    <Address>
+      <Number>1535</Number>
+      <Street>Broadway</Street>
+      <City>New York</City>
+      <State>NY</State>
+      <Zip>10036</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- ERROR 3: Missing Phone element -->
+  <Hotel>
+    <Name>Hilton Garden Inn</Name>
+    <Address NearestAirport="LAX">
+      <Number>2100</Number>
+      <Street>Sepulveda Blvd</Street>
+      <City>Los Angeles</City>
+      <State>CA</State>
+      <Zip>90025</Zip>
+    </Address>
+  </Hotel>
+
+  <!-- ERROR 4: Address element has no closing tag -->
+  <Hotel Rating="4.7">
+    <Name>Hyatt Regency</Name>
+    <Phone>312-565-1234</Phone>
+    <Phone>888-421-1442</Phone>
+    <Address NearestAirport="ORD">
+      <Number>151</Number>
+      <Street>E Wacker Dr</Street>
+      <City>Chicago</City>
+      <State>IL</State>
+      <Zip>60601</Zip>
+  </Hotel>
+
+  <!-- ERROR 5: Two Name elements provided -->
+  <Hotel>
+    <Name>Sheraton Phoenix Downtown</Name>
+    <Name>Sheraton Downtown</Name>
+    <Phone>602-262-2500</Phone>
+    <Address NearestAirport="Sky Harbor">
+      <Number>340</Number>
+      <Street>N 3rd St</Street>
+      <City>Phoenix</City>
+      <State>AZ</State>
+      <Zip>85004</Zip>
+    </Address>
+  </Hotel>
+
+</Hotel>
